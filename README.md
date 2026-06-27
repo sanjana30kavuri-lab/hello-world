@@ -1,3 +1,3 @@
 # Hello World Project
 
-This project shoes Hello World on the screen
+This project shows Hello World on the screen
